@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>longhorizon.sh</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: #0a0a0a;
+            color: #e0e0e0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            padding: 60px 20px;
+        }
+
+        .container {
+            max-width: 720px;
+            width: 100%;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+
+        .subtitle {
+            color: #888;
+            font-size: 0.95rem;
+            margin-bottom: 48px;
+        }
+
+        .links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .links li {
+            padding: 14px 16px;
+            border-radius: 8px;
+            transition: background 0.15s;
+        }
+
+        .links li:hover {
+            background: #1a1a1a;
+        }
+
+        .links a {
+            text-decoration: none;
+            color: #e0e0e0;
+            display: block;
+        }
+
+        .links a:hover {
+            color: #ffffff;
+        }
+
+        .link-title {
+            font-size: 0.95rem;
+            font-weight: 500;
+            line-height: 1.4;
+        }
+
+        .link-meta {
+            font-size: 0.8rem;
+            color: #666;
+            margin-top: 4px;
+        }
+
+        .section-label {
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #555;
+            padding: 32px 16px 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>longhorizon.sh</h1>
+        <p class="subtitle">Papers and resources on long-horizon AI agents</p>
+
+        <div class="section-label">November 2024</div>
+        <ul class="links">
+            <li><a href="https://metr.org/blog/2024-11-22-evaluating-r-d-capabilities-of-llms/" target="_blank">
+                <div class="link-title">Evaluating Frontier AI R&D Capabilities of Language Model Agents Against Human Experts</div>
+                <div class="link-meta">Nov 22, 2024 &middot; METR Blog</div>
+            </a></li>
+            <li><a href="https://arxiv.org/pdf/2411.15114" target="_blank">
+                <div class="link-title">RE-Bench: Evaluating Frontier AI R&D Capabilities of Language Model Agents Against Human Experts</div>
+                <div class="link-meta">Nov 22, 2024 &middot; arXiv</div>
+            </a></li>
+        </ul>
+
+        <div class="section-label">February 2025</div>
+        <ul class="links">
+            <li><a href="https://www.alphaxiv.org/abs/2502.01600" target="_blank">
+                <div class="link-title">Reinforcement Learning for Long-Horizon Interactive LLM Agents</div>
+                <div class="link-meta">Feb 2025 &middot; alphaXiv</div>
+            </a></li>
+        </ul>
+
+        <div class="section-label">March 2025</div>
+        <ul class="links">
+            <li><a href="https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/" target="_blank">
+                <div class="link-title">Measuring AI Ability to Complete Long Tasks</div>
+                <div class="link-meta">Mar 19, 2025 &middot; METR Blog</div>
+            </a></li>
+            <li><a href="https://arxiv.org/abs/2503.17354" target="_blank">
+                <div class="link-title">HCAST: Human-Calibrated Autonomy Software Tasks</div>
+                <div class="link-meta">Mar 21, 2025 &middot; arXiv</div>
+            </a></li>
+        </ul>
+
+        <div class="section-label">July 2025</div>
+        <ul class="links">
+            <li><a href="https://metr.org/blog/2025-07-14-how-does-time-horizon-vary-across-domains/" target="_blank">
+                <div class="link-title">How Does Time Horizon Vary Across Domains?</div>
+                <div class="link-meta">Jul 14, 2025 &middot; METR Blog</div>
+            </a></li>
+        </ul>
+
+        <div class="section-label">September 2025</div>
+        <ul class="links">
+            <li><a href="https://www.alphaxiv.org/abs/2509.09677" target="_blank">
+                <div class="link-title">The Illusion of Diminishing Returns: Measuring Long Horizon Execution in LLMs</div>
+                <div class="link-meta">Sep 11, 2025 &middot; alphaXiv</div>
+            </a></li>
+            <li><a href="https://www.alphaxiv.org/abs/2509.13309" target="_blank">
+                <div class="link-title">WebResearcher: Unleashing Unbounded Reasoning Capability in Long-Horizon Agents</div>
+                <div class="link-meta">Sep 16, 2025 &middot; alphaXiv</div>
+            </a></li>
+        </ul>
+
+        <div class="section-label">December 2025</div>
+        <ul class="links">
+            <li><a href="https://huggingface.co/papers/2512.10739" target="_blank">
+                <div class="link-title">Long-Horizon Reasoning Agent for Olympiad-Level Mathematical Problem Solving</div>
+                <div class="link-meta">Dec 15, 2025 &middot; Hugging Face</div>
+            </a></li>
+        </ul>
+
+        <div class="section-label">February 2026</div>
+        <ul class="links">
+            <li><a href="https://arxiv.org/pdf/2602.05843" target="_blank">
+                <div class="link-title">OdysseyArena: Benchmarking LLMs for Long-Horizon, Active and Inductive Interactions</div>
+                <div class="link-meta">Feb 5, 2026 &middot; arXiv</div>
+            </a></li>
+            <li><a href="https://huggingface.co/papers/2602.09514" target="_blank">
+                <div class="link-title">Evaluating LLMs for Long-Horizon Plan-and-Execute in Interactive Economies</div>
+                <div class="link-meta">Feb 11, 2026 &middot; Hugging Face</div>
+            </a></li>
+            <li><a href="https://www.alphaxiv.org/abs/2602.17547" target="_blank">
+                <div class="link-title">KLong: Training LLM Agent for Extremely Long-Horizon Tasks</div>
+                <div class="link-meta">Feb 19, 2026 &middot; alphaXiv</div>
+            </a></li>
+        </ul>
+
+        <div class="section-label">March 2026</div>
+        <ul class="links">
+            <li><a href="https://huggingface.co/papers/2603.18429" target="_blank">
+                <div class="link-title">AndroTMem: From Interaction Trajectories to Anchored Memory in Long-Horizon GUI Agents</div>
+                <div class="link-meta">Mar 20, 2026 &middot; Hugging Face</div>
+            </a></li>
+            <li><a href="https://arxiv.org/pdf/2603.19685" target="_blank">
+                <div class="link-title">A Subgoal-Driven Framework for Improving Long-Horizon LLM Agents</div>
+                <div class="link-meta">Mar 20, 2026 &middot; arXiv</div>
+            </a></li>
+        </ul>
+
+    </div>
+</body>
+</html>
